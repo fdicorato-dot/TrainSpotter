@@ -1,131 +1,51 @@
 [
  {
-  "ticker": "INSM",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 90,
-  "breakout_level": 170.95,
-  "adr_pct": 3.96,
-  "avg_volume": 9824105.0,
-  "criteria": [
-   "volumen_aufbau:1.5x",
-   "nahe_ausbruch:-0.2%",
-   "trend_intakt",
-   "rel_staerke:+40pp"
-  ],
-  "name": "Insmed Incorporated"
- },
- {
   "ticker": "GEN",
   "market": "us",
   "liste": "spekulativ",
   "score": 90,
-  "breakout_level": 31.17,
-  "adr_pct": 3.44,
-  "avg_volume": 9410125.0,
+  "breakout_level": 31.61,
+  "adr_pct": 3.42,
+  "avg_volume": 9411485.0,
   "criteria": [
    "volumen_aufbau:2.2x",
-   "nahe_ausbruch:0.9%",
+   "nahe_ausbruch:-0.9%",
    "trend_intakt",
    "rel_staerke:+9pp"
   ],
   "name": "Gen Digital Inc."
  },
  {
-  "ticker": "NTSK",
+  "ticker": "CELH",
   "market": "us",
   "liste": "spekulativ",
   "score": 90,
-  "breakout_level": 29.3,
-  "adr_pct": 7.84,
-  "avg_volume": 6964750.0,
-  "criteria": [
-   "volumen_aufbau:1.9x",
-   "nahe_ausbruch:-3.3%",
-   "trend_intakt",
-   "rel_staerke:+101pp"
-  ],
-  "name": "Netskope, Inc."
- },
- {
-  "ticker": "BNAI",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 90,
-  "breakout_level": 16.5,
-  "adr_pct": 21.04,
-  "avg_volume": 5170620.0,
-  "criteria": [
-   "volumen_aufbau:2.7x",
-   "nahe_ausbruch:-1.9%",
-   "trend_intakt",
-   "rel_staerke:+57pp"
-  ],
-  "name": "Brand Engagement Network Inc."
- },
- {
-  "ticker": "CHTR",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 90,
-  "breakout_level": 156.56,
-  "adr_pct": 5.83,
-  "avg_volume": 3624565.0,
+  "breakout_level": 34.46,
+  "adr_pct": 6.38,
+  "avg_volume": 6939720.0,
   "criteria": [
    "volumen_aufbau:1.5x",
-   "nahe_ausbruch:-2.7%",
+   "nahe_ausbruch:-2.6%",
    "trend_intakt",
-   "rel_staerke:+8pp"
+   "rel_staerke:+25pp"
   ],
-  "name": "Charter Communications, Inc."
+  "name": "Celsius Holdings, Inc."
  },
  {
   "ticker": "OCTV",
   "market": "us",
   "liste": "spekulativ",
   "score": 90,
-  "breakout_level": 22.86,
-  "adr_pct": 3.91,
-  "avg_volume": 3046500.0,
+  "breakout_level": 22.87,
+  "adr_pct": 3.94,
+  "avg_volume": 3049730.0,
   "criteria": [
-   "volumen_aufbau:2.1x",
-   "nahe_ausbruch:-0.0%",
+   "volumen_aufbau:1.8x",
+   "nahe_ausbruch:-1.5%",
    "trend_intakt",
-   "rel_staerke:+28pp"
+   "rel_staerke:+29pp"
   ],
   "name": "Octave Intelligence plc"
- },
- {
-  "ticker": "COGT",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 90,
-  "breakout_level": 39.57,
-  "adr_pct": 6.47,
-  "avg_volume": 2864910.0,
-  "criteria": [
-   "volumen_aufbau:1.5x",
-   "nahe_ausbruch:-1.4%",
-   "trend_intakt",
-   "rel_staerke:+14pp"
-  ],
-  "name": "Cogent Biosciences, Inc."
- },
- {
-  "ticker": "LFTO",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 90,
-  "breakout_level": 26.88,
-  "adr_pct": 7.96,
-  "avg_volume": 2431345.0,
-  "criteria": [
-   "volumen_aufbau:2.7x",
-   "nahe_ausbruch:-2.5%",
-   "trend_intakt",
-   "rel_staerke:+44pp"
-  ],
-  "name": "Liftoff Mobile, Inc."
  },
  {
   "ticker": "LIND",
@@ -133,13 +53,13 @@
   "liste": "spekulativ",
   "score": 90,
   "breakout_level": 40.75,
-  "adr_pct": 4.71,
-  "avg_volume": 1875135.0,
+  "adr_pct": 4.28,
+  "avg_volume": 2046520.0,
   "criteria": [
-   "volumen_aufbau:5.5x",
-   "nahe_ausbruch:-1.0%",
+   "volumen_aufbau:6.4x",
+   "nahe_ausbruch:-0.8%",
    "trend_intakt",
-   "rel_staerke:+56pp"
+   "rel_staerke:+62pp"
   ],
   "name": "Lindblad Expeditions Holdings Inc."
  },
@@ -148,16 +68,32 @@
   "market": "us",
   "liste": "spekulativ",
   "score": 90,
-  "breakout_level": 174.59,
-  "adr_pct": 3.51,
-  "avg_volume": 1854235.0,
+  "breakout_level": 174.95,
+  "adr_pct": 3.44,
+  "avg_volume": 1816125.0,
   "criteria": [
    "volumen_aufbau:2.0x",
-   "nahe_ausbruch:-0.9%",
+   "nahe_ausbruch:-1.4%",
    "trend_intakt",
-   "rel_staerke:+15pp"
+   "rel_staerke:+14pp"
   ],
   "name": "Neurocrine Biosciences, Inc."
+ },
+ {
+  "ticker": "CHA",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 90,
+  "breakout_level": 13.1,
+  "adr_pct": 6.09,
+  "avg_volume": 1264325.0,
+  "criteria": [
+   "volumen_aufbau:2.1x",
+   "nahe_ausbruch:-0.8%",
+   "trend_intakt",
+   "rel_staerke:+26pp"
+  ],
+  "name": "Chagee Holdings Limited"
  },
  {
   "ticker": "ATAT",
@@ -165,31 +101,15 @@
   "liste": "spekulativ",
   "score": 90,
   "breakout_level": 41.5,
-  "adr_pct": 3.44,
-  "avg_volume": 1265690.0,
-  "criteria": [
-   "volumen_aufbau:1.8x",
-   "nahe_ausbruch:-1.8%",
-   "trend_intakt",
-   "rel_staerke:+28pp"
-  ],
-  "name": "Atour Lifestyle Holdings Limited"
- },
- {
-  "ticker": "SRZN",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 90,
-  "breakout_level": 33.75,
-  "adr_pct": 6.82,
-  "avg_volume": 235735.0,
+  "adr_pct": 3.38,
+  "avg_volume": 1262275.0,
   "criteria": [
    "volumen_aufbau:1.6x",
-   "nahe_ausbruch:-1.1%",
+   "nahe_ausbruch:-3.7%",
    "trend_intakt",
-   "rel_staerke:+65pp"
+   "rel_staerke:+25pp"
   ],
-  "name": "Surrozen, Inc."
+  "name": "Atour Lifestyle Holdings Limited"
  },
  {
   "ticker": "CG",
@@ -197,29 +117,14 @@
   "liste": "spekulativ",
   "score": 70,
   "breakout_level": 42.5225,
-  "adr_pct": 3.78,
-  "avg_volume": 4414335.0,
+  "adr_pct": 3.79,
+  "avg_volume": 4221095.0,
   "criteria": [
-   "volumen_aufbau:1.7x",
-   "nahe_ausbruch:-3.6%",
+   "volumen_aufbau:1.6x",
+   "nahe_ausbruch:-2.8%",
    "trend_intakt"
   ],
   "name": "The Carlyle Group Inc."
- },
- {
-  "ticker": "GTLB",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 70,
-  "breakout_level": 53.58,
-  "adr_pct": 5.78,
-  "avg_volume": 3821320.0,
-  "criteria": [
-   "volumen_aufbau:2.8x",
-   "nahe_ausbruch:0.2%",
-   "rel_staerke:+17pp"
-  ],
-  "name": "GitLab Inc."
  },
  {
   "ticker": "VOR",
@@ -227,55 +132,25 @@
   "liste": "spekulativ",
   "score": 70,
   "breakout_level": 21.845,
-  "adr_pct": 6.43,
-  "avg_volume": 1025820.0,
+  "adr_pct": 6.58,
+  "avg_volume": 1194850.0,
   "criteria": [
-   "volumen_aufbau:1.7x",
-   "nahe_ausbruch:-3.5%",
+   "volumen_aufbau:2.4x",
+   "nahe_ausbruch:-0.9%",
    "trend_intakt"
   ],
   "name": "Vor Biopharma Inc."
- },
- {
-  "ticker": "PI",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 70,
-  "breakout_level": 194.0,
-  "adr_pct": 6.36,
-  "avg_volume": 347720.0,
-  "criteria": [
-   "volumen_aufbau:1.5x",
-   "nahe_ausbruch:-1.8%",
-   "rel_staerke:+14pp"
-  ],
-  "name": "Impinj, Inc."
- },
- {
-  "ticker": "AMZN",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 275.34,
-  "adr_pct": 3.5,
-  "avg_volume": 50369605.0,
-  "criteria": [
-   "nahe_ausbruch:-4.7%",
-   "trend_intakt",
-   "rel_staerke:+6pp"
-  ],
-  "name": "Amazon.com, Inc."
  },
  {
   "ticker": "TSLA",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 425.66,
-  "adr_pct": 4.59,
-  "avg_volume": 35561220.0,
+  "breakout_level": 427.86,
+  "adr_pct": 4.52,
+  "avg_volume": 34422185.0,
   "criteria": [
-   "nahe_ausbruch:-0.3%",
+   "nahe_ausbruch:-0.7%",
    "trend_intakt",
    "rel_staerke:+19pp"
   ],
@@ -287,12 +162,12 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 6.0,
-  "adr_pct": 5.6,
-  "avg_volume": 11577285.0,
+  "adr_pct": 5.58,
+  "avg_volume": 11401290.0,
   "criteria": [
-   "nahe_ausbruch:-3.0%",
+   "nahe_ausbruch:-3.3%",
    "trend_intakt",
-   "rel_staerke:+19pp"
+   "rel_staerke:+18pp"
   ],
   "name": "Peloton Interactive, Inc."
  },
@@ -301,30 +176,30 @@
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 52.4766,
-  "adr_pct": 2.26,
-  "avg_volume": 10777405.0,
+  "breakout_level": 52.98,
+  "adr_pct": 2.14,
+  "avg_volume": 10482335.0,
   "criteria": [
-   "nahe_ausbruch:0.2%",
+   "nahe_ausbruch:-0.6%",
    "trend_intakt",
-   "rel_staerke:+11pp"
+   "rel_staerke:+12pp"
   ],
   "name": "CSX Corporation"
  },
  {
-  "ticker": "PYPL",
+  "ticker": "INSM",
   "market": "us",
-  "liste": "konservativ",
+  "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 60.87,
-  "adr_pct": 2.77,
-  "avg_volume": 9814450.0,
+  "breakout_level": 171.31,
+  "adr_pct": 3.61,
+  "avg_volume": 10169325.0,
   "criteria": [
-   "nahe_ausbruch:-3.1%",
+   "nahe_ausbruch:-0.5%",
    "trend_intakt",
-   "rel_staerke:+14pp"
+   "rel_staerke:+35pp"
   ],
-  "name": "PayPal Holdings, Inc."
+  "name": "Insmed Incorporated"
  },
  {
   "ticker": "FOXA",
@@ -332,14 +207,29 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 70.47,
-  "adr_pct": 3.42,
-  "avg_volume": 9244060.0,
+  "adr_pct": 3.35,
+  "avg_volume": 9107315.0,
   "criteria": [
-   "nahe_ausbruch:-3.5%",
+   "nahe_ausbruch:-4.7%",
    "trend_intakt",
    "rel_staerke:+8pp"
   ],
   "name": "Fox Corporation"
+ },
+ {
+  "ticker": "CHYM",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 35.29,
+  "adr_pct": 4.34,
+  "avg_volume": 8750895.0,
+  "criteria": [
+   "nahe_ausbruch:0.6%",
+   "trend_intakt",
+   "rel_staerke:+6pp"
+  ],
+  "name": "Chime Financial, Inc."
  },
  {
   "ticker": "XEL",
@@ -347,59 +237,29 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 82.53,
-  "adr_pct": 1.63,
-  "avg_volume": 9012265.0,
+  "adr_pct": 1.54,
+  "avg_volume": 8750525.0,
   "criteria": [
-   "nahe_ausbruch:-0.6%",
+   "nahe_ausbruch:-0.1%",
    "trend_intakt",
-   "rel_staerke:+11pp"
+   "rel_staerke:+12pp"
   ],
   "name": "Xcel Energy Inc."
  },
  {
-  "ticker": "PDD",
+  "ticker": "ROIV",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 91.39,
-  "adr_pct": 3.03,
-  "avg_volume": 8991650.0,
+  "breakout_level": 46.79,
+  "adr_pct": 3.74,
+  "avg_volume": 8200395.0,
   "criteria": [
-   "nahe_ausbruch:-4.9%",
+   "nahe_ausbruch:0.9%",
    "trend_intakt",
-   "rel_staerke:+12pp"
+   "rel_staerke:+16pp"
   ],
-  "name": "PDD Holdings Inc."
- },
- {
-  "ticker": "MDLZ",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 68.92,
-  "adr_pct": 1.89,
-  "avg_volume": 8516430.0,
-  "criteria": [
-   "nahe_ausbruch:-2.8%",
-   "trend_intakt",
-   "rel_staerke:+13pp"
-  ],
-  "name": "Mondelez International, Inc."
- },
- {
-  "ticker": "CHYM",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 34.95,
-  "adr_pct": 4.37,
-  "avg_volume": 8505220.0,
-  "criteria": [
-   "nahe_ausbruch:-0.3%",
-   "trend_intakt",
-   "rel_staerke:+11pp"
-  ],
-  "name": "Chime Financial, Inc."
+  "name": "Roivant Sciences Ltd."
  },
  {
   "ticker": "EXC",
@@ -407,12 +267,12 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 47.05,
-  "adr_pct": 1.61,
-  "avg_volume": 8284910.0,
+  "adr_pct": 1.52,
+  "avg_volume": 8046660.0,
   "criteria": [
-   "nahe_ausbruch:-2.0%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+8pp"
+   "rel_staerke:+9pp"
   ],
   "name": "Exelon Corporation"
  },
@@ -421,15 +281,90 @@
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 110.8451,
-  "adr_pct": 2.73,
-  "avg_volume": 8189805.0,
+  "breakout_level": 112.12,
+  "adr_pct": 2.67,
+  "avg_volume": 7950220.0,
   "criteria": [
-   "nahe_ausbruch:-0.8%",
+   "nahe_ausbruch:-2.4%",
    "trend_intakt",
-   "rel_staerke:+12pp"
+   "rel_staerke:+13pp"
   ],
   "name": "Starbucks Corporation"
+ },
+ {
+  "ticker": "FAST",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 56.27,
+  "adr_pct": 2.36,
+  "avg_volume": 6997800.0,
+  "criteria": [
+   "nahe_ausbruch:-4.7%",
+   "trend_intakt",
+   "rel_staerke:+13pp"
+  ],
+  "name": "Fastenal Company"
+ },
+ {
+  "ticker": "VGAS",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 3.61,
+  "adr_pct": 4.91,
+  "avg_volume": 6996580.0,
+  "criteria": [
+   "volumen_aufbau:3636.2x",
+   "trend_intakt",
+   "rel_staerke:+116pp"
+  ],
+  "name": "Verde Clean Fuels, Inc."
+ },
+ {
+  "ticker": "NWL",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 7.17,
+  "adr_pct": 4.77,
+  "avg_volume": 6722940.0,
+  "criteria": [
+   "volumen_aufbau:1.6x",
+   "trend_intakt",
+   "rel_staerke:+16pp"
+  ],
+  "name": "Newell Brands Inc."
+ },
+ {
+  "ticker": "WEN",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 9.52,
+  "adr_pct": 4.13,
+  "avg_volume": 6664195.0,
+  "criteria": [
+   "nahe_ausbruch:0.2%",
+   "trend_intakt",
+   "rel_staerke:+31pp"
+  ],
+  "name": "Wendy's Company (The)"
+ },
+ {
+  "ticker": "ERAS",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 18.88,
+  "adr_pct": 8.32,
+  "avg_volume": 6598800.0,
+  "criteria": [
+   "nahe_ausbruch:-0.9%",
+   "trend_intakt",
+   "rel_staerke:+22pp"
+  ],
+  "name": "Erasca, Inc."
  },
  {
   "ticker": "KMB",
@@ -437,29 +372,14 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 112.91,
-  "adr_pct": 2.42,
-  "avg_volume": 6956605.0,
+  "adr_pct": 2.28,
+  "avg_volume": 6450570.0,
   "criteria": [
-   "nahe_ausbruch:-3.2%",
+   "nahe_ausbruch:-3.0%",
    "trend_intakt",
-   "rel_staerke:+10pp"
+   "rel_staerke:+14pp"
   ],
   "name": "Kimberly-Clark Corporation"
- },
- {
-  "ticker": "ORLY",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 97.37,
-  "adr_pct": 2.07,
-  "avg_volume": 6638360.0,
-  "criteria": [
-   "nahe_ausbruch:-4.4%",
-   "trend_intakt",
-   "rel_staerke:+12pp"
-  ],
-  "name": "O'Reilly Automotive, Inc."
  },
  {
   "ticker": "GILD",
@@ -467,12 +387,12 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 179.68,
-  "adr_pct": 2.59,
-  "avg_volume": 6493285.0,
+  "adr_pct": 2.49,
+  "avg_volume": 6273385.0,
   "criteria": [
-   "nahe_ausbruch:-3.0%",
+   "nahe_ausbruch:-4.4%",
    "trend_intakt",
-   "rel_staerke:+23pp"
+   "rel_staerke:+22pp"
   ],
   "name": "Gilead Sciences, Inc."
  },
@@ -482,89 +402,44 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 24.54,
-  "adr_pct": 3.27,
-  "avg_volume": 6249360.0,
+  "adr_pct": 3.21,
+  "avg_volume": 6126610.0,
   "criteria": [
-   "nahe_ausbruch:-3.9%",
+   "nahe_ausbruch:-3.7%",
    "trend_intakt",
-   "rel_staerke:+13pp"
+   "rel_staerke:+12pp"
   ],
   "name": "The Campbell's Company"
- },
- {
-  "ticker": "APP",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 438.21,
-  "adr_pct": 6.24,
-  "avg_volume": 6211525.0,
-  "criteria": [
-   "nahe_ausbruch:-3.6%",
-   "trend_intakt",
-   "rel_staerke:+39pp"
-  ],
-  "name": "Applovin Corporation"
- },
- {
-  "ticker": "TTWO",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 243.1,
-  "adr_pct": 5.9,
-  "avg_volume": 5854715.0,
-  "criteria": [
-   "nahe_ausbruch:-1.2%",
-   "trend_intakt",
-   "rel_staerke:+16pp"
-  ],
-  "name": "Take-Two Interactive Software, Inc."
- },
- {
-  "ticker": "SAIL",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 24.41,
-  "adr_pct": 6.02,
-  "avg_volume": 4957685.0,
-  "criteria": [
-   "nahe_ausbruch:-4.4%",
-   "trend_intakt",
-   "rel_staerke:+35pp"
-  ],
-  "name": "SailPoint, Inc."
  },
  {
   "ticker": "SNY",
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 54.78,
+  "breakout_level": 55.0,
   "adr_pct": 1.85,
-  "avg_volume": 4774615.0,
+  "avg_volume": 4674455.0,
   "criteria": [
-   "nahe_ausbruch:-0.2%",
+   "nahe_ausbruch:-1.6%",
    "trend_intakt",
-   "rel_staerke:+30pp"
+   "rel_staerke:+29pp"
   ],
   "name": "Sanofi"
  },
  {
-  "ticker": "SIRI",
+  "ticker": "IRWD",
   "market": "us",
-  "liste": "konservativ",
+  "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 33.4856,
-  "adr_pct": 2.93,
-  "avg_volume": 4156720.0,
+  "breakout_level": 6.44,
+  "adr_pct": 6.0,
+  "avg_volume": 4081195.0,
   "criteria": [
-   "nahe_ausbruch:-0.5%",
+   "volumen_aufbau:1.9x",
    "trend_intakt",
-   "rel_staerke:+20pp"
+   "rel_staerke:+52pp"
   ],
-  "name": "SiriusXM Holdings Inc."
+  "name": "Ironwood Pharmaceuticals, Inc."
  },
  {
   "ticker": "ULCC",
@@ -572,29 +447,89 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 8.73,
-  "adr_pct": 6.67,
-  "avg_volume": 4147855.0,
+  "adr_pct": 6.44,
+  "avg_volume": 4040370.0,
   "criteria": [
-   "nahe_ausbruch:-2.9%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+52pp"
+   "rel_staerke:+55pp"
   ],
   "name": "Frontier Group Holdings, Inc."
+ },
+ {
+  "ticker": "RETO",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 35.32,
+  "adr_pct": 70.7,
+  "avg_volume": 3966070.0,
+  "criteria": [
+   "volumen_aufbau:27.2x",
+   "trend_intakt",
+   "rel_staerke:+26pp"
+  ],
+  "name": "ReTo Eco-Solutions, Inc."
  },
  {
   "ticker": "RPRX",
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 71.8,
-  "adr_pct": 2.45,
-  "avg_volume": 3913865.0,
+  "breakout_level": 72.4,
+  "adr_pct": 2.33,
+  "avg_volume": 3919040.0,
   "criteria": [
-   "nahe_ausbruch:0.3%",
+   "nahe_ausbruch:-0.1%",
    "trend_intakt",
    "rel_staerke:+23pp"
   ],
   "name": "Royalty Pharma plc"
+ },
+ {
+  "ticker": "GMAB",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 59.578,
+  "adr_pct": 3.32,
+  "avg_volume": 3852865.0,
+  "criteria": [
+   "nahe_ausbruch:0.6%",
+   "trend_intakt",
+   "rel_staerke:+84pp"
+  ],
+  "name": "Genmab A/S"
+ },
+ {
+  "ticker": "SIRI",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 33.62,
+  "adr_pct": 2.74,
+  "avg_volume": 3803470.0,
+  "criteria": [
+   "nahe_ausbruch:-0.7%",
+   "trend_intakt",
+   "rel_staerke:+21pp"
+  ],
+  "name": "SiriusXM Holdings Inc."
+ },
+ {
+  "ticker": "VKTX",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 35.1,
+  "adr_pct": 6.48,
+  "avg_volume": 3748365.0,
+  "criteria": [
+   "nahe_ausbruch:-1.7%",
+   "trend_intakt",
+   "rel_staerke:+8pp"
+  ],
+  "name": "Viking Therapeutics, Inc."
  },
  {
   "ticker": "XERS",
@@ -602,12 +537,12 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 18.74,
-  "adr_pct": 4.69,
-  "avg_volume": 3813930.0,
+  "adr_pct": 4.51,
+  "avg_volume": 3748325.0,
   "criteria": [
-   "nahe_ausbruch:-0.6%",
+   "nahe_ausbruch:-1.4%",
    "trend_intakt",
-   "rel_staerke:+123pp"
+   "rel_staerke:+143pp"
   ],
   "name": "Xeris Biopharma Holdings, Inc."
  },
@@ -616,45 +551,30 @@
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 4.29,
-  "adr_pct": 5.02,
-  "avg_volume": 3664320.0,
+  "breakout_level": 4.3,
+  "adr_pct": 4.85,
+  "avg_volume": 3619865.0,
   "criteria": [
-   "nahe_ausbruch:-1.2%",
+   "nahe_ausbruch:-0.7%",
    "trend_intakt",
-   "rel_staerke:+5pp"
+   "rel_staerke:+11pp"
   ],
   "name": "MannKind Corporation"
  },
  {
-  "ticker": "GEHC",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 87.56,
-  "adr_pct": 2.55,
-  "avg_volume": 3621245.0,
-  "criteria": [
-   "nahe_ausbruch:-4.8%",
-   "trend_intakt",
-   "rel_staerke:+28pp"
-  ],
-  "name": "GE HealthCare Technologies Inc."
- },
- {
-  "ticker": "RARE",
+  "ticker": "CHTR",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 18.63,
-  "adr_pct": 4.92,
-  "avg_volume": 3568610.0,
+  "breakout_level": 156.56,
+  "adr_pct": 5.71,
+  "avg_volume": 3540305.0,
   "criteria": [
-   "nahe_ausbruch:-1.3%",
+   "nahe_ausbruch:-3.6%",
    "trend_intakt",
-   "rel_staerke:+27pp"
+   "rel_staerke:+16pp"
   ],
-  "name": "Ultragenyx Pharmaceutical Inc."
+  "name": "Charter Communications, Inc."
  },
  {
   "ticker": "DRH",
@@ -662,89 +582,74 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 14.86,
-  "adr_pct": 2.47,
-  "avg_volume": 3466125.0,
+  "adr_pct": 2.42,
+  "avg_volume": 3392290.0,
   "criteria": [
    "nahe_ausbruch:-1.3%",
    "trend_intakt",
-   "rel_staerke:+27pp"
+   "rel_staerke:+26pp"
   ],
   "name": "Diamondrock Hospitality Company"
- },
- {
-  "ticker": "SUPN",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 31.62,
-  "adr_pct": 4.55,
-  "avg_volume": 3401940.0,
-  "criteria": [
-   "nahe_ausbruch:-2.4%",
-   "trend_intakt",
-   "rel_staerke:+19pp"
-  ],
-  "name": "Supernus, Inc."
  },
  {
   "ticker": "FER",
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 62.915,
+  "breakout_level": 62.945,
   "adr_pct": 2.1,
-  "avg_volume": 3310490.0,
+  "avg_volume": 3337730.0,
   "criteria": [
-   "nahe_ausbruch:-0.3%",
+   "nahe_ausbruch:-1.0%",
    "trend_intakt",
-   "rel_staerke:+13pp"
+   "rel_staerke:+15pp"
   ],
   "name": "Ferrovial N.V."
+ },
+ {
+  "ticker": "RARE",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 18.63,
+  "adr_pct": 4.68,
+  "avg_volume": 3279220.0,
+  "criteria": [
+   "nahe_ausbruch:0.2%",
+   "trend_intakt",
+   "rel_staerke:+33pp"
+  ],
+  "name": "Ultragenyx Pharmaceutical Inc."
  },
  {
   "ticker": "NDAQ",
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 111.79,
-  "adr_pct": 2.19,
-  "avg_volume": 3305860.0,
+  "breakout_level": 113.63,
+  "adr_pct": 2.17,
+  "avg_volume": 3228295.0,
   "criteria": [
-   "nahe_ausbruch:0.9%",
+   "nahe_ausbruch:-1.8%",
    "trend_intakt",
-   "rel_staerke:+23pp"
+   "rel_staerke:+22pp"
   ],
   "name": "Nasdaq, Inc."
  },
  {
-  "ticker": "VRDN",
+  "ticker": "SUPN",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 40.0,
-  "adr_pct": 5.92,
-  "avg_volume": 3182300.0,
+  "breakout_level": 31.64,
+  "adr_pct": 4.27,
+  "avg_volume": 3163915.0,
   "criteria": [
-   "nahe_ausbruch:-3.1%",
+   "nahe_ausbruch:-3.4%",
    "trend_intakt",
-   "rel_staerke:+71pp"
+   "rel_staerke:+16pp"
   ],
-  "name": "Viridian Therapeutics, Inc."
- },
- {
-  "ticker": "HONA",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 171.19,
-  "adr_pct": 4.33,
-  "avg_volume": 3086315.0,
-  "criteria": [
-   "nahe_ausbruch:-2.6%",
-   "trend_intakt",
-   "rel_staerke:+11pp"
-  ],
-  "name": "Honeywell Aerospace Inc."
+  "name": "Supernus, Inc."
  },
  {
   "ticker": "BMRN",
@@ -752,12 +657,12 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 69.61,
-  "adr_pct": 3.76,
-  "avg_volume": 3047510.0,
+  "adr_pct": 3.71,
+  "avg_volume": 2966980.0,
   "criteria": [
-   "nahe_ausbruch:-4.8%",
+   "nahe_ausbruch:-4.1%",
    "trend_intakt",
-   "rel_staerke:+6pp"
+   "rel_staerke:+7pp"
   ],
   "name": "BioMarin Pharmaceutical Inc."
  },
@@ -767,27 +672,72 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 111.66,
-  "adr_pct": 2.72,
-  "avg_volume": 3035065.0,
+  "adr_pct": 2.62,
+  "avg_volume": 2964640.0,
   "criteria": [
-   "nahe_ausbruch:-1.0%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+20pp"
+   "rel_staerke:+16pp"
   ],
   "name": "Liberty Media Corporation"
+ },
+ {
+  "ticker": "HONA",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 175.42,
+  "adr_pct": 4.3,
+  "avg_volume": 2964425.0,
+  "criteria": [
+   "nahe_ausbruch:-1.8%",
+   "trend_intakt",
+   "rel_staerke:+17pp"
+  ],
+  "name": "Honeywell Aerospace Inc."
+ },
+ {
+  "ticker": "COGT",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 39.74,
+  "adr_pct": 6.32,
+  "avg_volume": 2895215.0,
+  "criteria": [
+   "nahe_ausbruch:-1.7%",
+   "trend_intakt",
+   "rel_staerke:+17pp"
+  ],
+  "name": "Cogent Biosciences, Inc."
+ },
+ {
+  "ticker": "TNGX",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 27.0,
+  "adr_pct": 7.4,
+  "avg_volume": 2888810.0,
+  "criteria": [
+   "nahe_ausbruch:0.3%",
+   "trend_intakt",
+   "rel_staerke:+16pp"
+  ],
+  "name": "Tango Therapeutics, Inc."
  },
  {
   "ticker": "AMGN",
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 481.2106,
-  "adr_pct": 2.74,
-  "avg_volume": 2984985.0,
+  "breakout_level": 485.99,
+  "adr_pct": 2.66,
+  "avg_volume": 2836610.0,
   "criteria": [
-   "nahe_ausbruch:0.2%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+27pp"
+   "rel_staerke:+26pp"
   ],
   "name": "Amgen Inc."
  },
@@ -797,104 +747,74 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 21.36,
-  "adr_pct": 2.33,
-  "avg_volume": 2965830.0,
+  "adr_pct": 2.25,
+  "avg_volume": 2797430.0,
   "criteria": [
-   "nahe_ausbruch:-1.2%",
+   "nahe_ausbruch:0.9%",
    "trend_intakt",
-   "rel_staerke:+6pp"
+   "rel_staerke:+8pp"
   ],
   "name": "Sabra Health Care REIT, Inc."
- },
- {
-  "ticker": "MGNI",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 29.78,
-  "adr_pct": 4.4,
-  "avg_volume": 2834410.0,
-  "criteria": [
-   "nahe_ausbruch:-4.9%",
-   "trend_intakt",
-   "rel_staerke:+23pp"
-  ],
-  "name": "Magnite, Inc."
  },
  {
   "ticker": "HON",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 235.82,
-  "adr_pct": 3.1,
-  "avg_volume": 2819735.0,
+  "breakout_level": 237.48,
+  "adr_pct": 3.02,
+  "avg_volume": 2793090.0,
   "criteria": [
-   "nahe_ausbruch:0.2%",
+   "nahe_ausbruch:-0.1%",
    "trend_intakt",
-   "rel_staerke:+17pp"
+   "rel_staerke:+19pp"
   ],
   "name": "Honeywell International Inc."
+ },
+ {
+  "ticker": "RLAY",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 20.96,
+  "adr_pct": 6.09,
+  "avg_volume": 2785035.0,
+  "criteria": [
+   "nahe_ausbruch:-4.3%",
+   "trend_intakt",
+   "rel_staerke:+10pp"
+  ],
+  "name": "Relay Therapeutics, Inc."
+ },
+ {
+  "ticker": "VRDN",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 40.0,
+  "adr_pct": 5.3,
+  "avg_volume": 2711400.0,
+  "criteria": [
+   "nahe_ausbruch:-3.5%",
+   "trend_intakt",
+   "rel_staerke:+73pp"
+  ],
+  "name": "Viridian Therapeutics, Inc."
  },
  {
   "ticker": "FLYW",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 24.04,
-  "adr_pct": 4.35,
-  "avg_volume": 2804380.0,
+  "breakout_level": 24.065,
+  "adr_pct": 3.87,
+  "avg_volume": 2689960.0,
   "criteria": [
-   "nahe_ausbruch:-1.9%",
+   "nahe_ausbruch:-3.2%",
    "trend_intakt",
-   "rel_staerke:+35pp"
+   "rel_staerke:+34pp"
   ],
   "name": "Flywire Corporation"
- },
- {
-  "ticker": "LNT",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 75.12,
-  "adr_pct": 1.67,
-  "avg_volume": 2782540.0,
-  "criteria": [
-   "nahe_ausbruch:-2.3%",
-   "trend_intakt",
-   "rel_staerke:+11pp"
-  ],
-  "name": "Alliant Energy Corporation"
- },
- {
-  "ticker": "TNGX",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 27.0,
-  "adr_pct": 7.61,
-  "avg_volume": 2780220.0,
-  "criteria": [
-   "nahe_ausbruch:-2.3%",
-   "trend_intakt",
-   "rel_staerke:+20pp"
-  ],
-  "name": "Tango Therapeutics, Inc."
- },
- {
-  "ticker": "BBIO",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 92.25,
-  "adr_pct": 4.02,
-  "avg_volume": 2736515.0,
-  "criteria": [
-   "nahe_ausbruch:-4.7%",
-   "trend_intakt",
-   "rel_staerke:+21pp"
-  ],
-  "name": "BridgeBio Pharma, Inc."
  },
  {
   "ticker": "COST",
@@ -902,12 +822,12 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 1101.3,
-  "adr_pct": 1.59,
-  "avg_volume": 2706920.0,
+  "adr_pct": 1.58,
+  "avg_volume": 2678310.0,
   "criteria": [
-   "nahe_ausbruch:-1.0%",
+   "nahe_ausbruch:-0.5%",
    "trend_intakt",
-   "rel_staerke:+27pp"
+   "rel_staerke:+28pp"
   ],
   "name": "Costco Wholesale Corporation"
  },
@@ -916,15 +836,30 @@
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 25.48,
-  "adr_pct": 6.01,
-  "avg_volume": 2689190.0,
+  "breakout_level": 26.3,
+  "adr_pct": 5.97,
+  "avg_volume": 2657920.0,
   "criteria": [
-   "nahe_ausbruch:0.4%",
+   "nahe_ausbruch:-2.3%",
    "trend_intakt",
-   "rel_staerke:+77pp"
+   "rel_staerke:+81pp"
   ],
   "name": "Replimune Group, Inc."
+ },
+ {
+  "ticker": "LNT",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 75.12,
+  "adr_pct": 1.54,
+  "avg_volume": 2656205.0,
+  "criteria": [
+   "nahe_ausbruch:-1.7%",
+   "trend_intakt",
+   "rel_staerke:+13pp"
+  ],
+  "name": "Alliant Energy Corporation"
  },
  {
   "ticker": "FROG",
@@ -932,74 +867,89 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 121.85,
-  "adr_pct": 7.88,
-  "avg_volume": 2629405.0,
+  "adr_pct": 7.69,
+  "avg_volume": 2635220.0,
   "criteria": [
-   "nahe_ausbruch:-4.3%",
+   "nahe_ausbruch:-2.2%",
    "trend_intakt",
-   "rel_staerke:+38pp"
+   "rel_staerke:+39pp"
   ],
   "name": "JFrog Ltd."
+ },
+ {
+  "ticker": "BBIO",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 92.25,
+  "adr_pct": 3.93,
+  "avg_volume": 2585125.0,
+  "criteria": [
+   "nahe_ausbruch:-1.8%",
+   "trend_intakt",
+   "rel_staerke:+22pp"
+  ],
+  "name": "BridgeBio Pharma, Inc."
  },
  {
   "ticker": "NAVN",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 29.67,
-  "adr_pct": 5.84,
-  "avg_volume": 2541605.0,
+  "breakout_level": 29.94,
+  "adr_pct": 5.54,
+  "avg_volume": 2579830.0,
   "criteria": [
-   "nahe_ausbruch:-0.0%",
+   "nahe_ausbruch:0.8%",
    "trend_intakt",
-   "rel_staerke:+15pp"
+   "rel_staerke:+20pp"
   ],
   "name": "Navan, Inc."
  },
  {
-  "ticker": "AVPT",
+  "ticker": "LFTO",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 18.215,
-  "adr_pct": 3.72,
-  "avg_volume": 2453915.0,
+  "breakout_level": 27.1,
+  "adr_pct": 7.88,
+  "avg_volume": 2524345.0,
   "criteria": [
-   "nahe_ausbruch:-0.7%",
+   "volumen_aufbau:2.7x",
    "trend_intakt",
-   "rel_staerke:+41pp"
+   "rel_staerke:+40pp"
   ],
-  "name": "AvePoint, Inc."
+  "name": "Liftoff Mobile, Inc."
  },
  {
-  "ticker": "EVRG",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 88.95,
-  "adr_pct": 1.63,
-  "avg_volume": 2426325.0,
-  "criteria": [
-   "nahe_ausbruch:-0.9%",
-   "trend_intakt",
-   "rel_staerke:+12pp"
-  ],
-  "name": "Evergy, Inc."
- },
- {
-  "ticker": "CGON",
+  "ticker": "MWH",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 93.95,
-  "adr_pct": 7.49,
-  "avg_volume": 2350825.0,
+  "breakout_level": 31.92,
+  "adr_pct": 6.88,
+  "avg_volume": 2484690.0,
   "criteria": [
-   "nahe_ausbruch:-0.3%",
+   "nahe_ausbruch:-1.0%",
    "trend_intakt",
-   "rel_staerke:+31pp"
+   "rel_staerke:+29pp"
   ],
-  "name": "CG Oncology, Inc."
+  "name": "SOLV Energy, Inc."
+ },
+ {
+  "ticker": "TPG",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 50.76,
+  "adr_pct": 3.88,
+  "avg_volume": 2368675.0,
+  "criteria": [
+   "nahe_ausbruch:-1.5%",
+   "trend_intakt",
+   "rel_staerke:+6pp"
+  ],
+  "name": "TPG Inc."
  },
  {
   "ticker": "AEHL",
@@ -1007,87 +957,27 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 25.57,
-  "adr_pct": 24.59,
-  "avg_volume": 2350545.0,
+  "adr_pct": 25.07,
+  "avg_volume": 2292970.0,
   "criteria": [
    "volumen_aufbau:1.8x",
    "trend_intakt",
-   "rel_staerke:+32pp"
+   "rel_staerke:+37pp"
   ],
   "name": "Antelope Enterprise Holdings Limited"
- },
- {
-  "ticker": "SOLS",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 68.75,
-  "adr_pct": 4.55,
-  "avg_volume": 2345945.0,
-  "criteria": [
-   "nahe_ausbruch:0.6%",
-   "trend_intakt",
-   "rel_staerke:+11pp"
-  ],
-  "name": "Solstice Advanced Materials Inc."
- },
- {
-  "ticker": "ALEC",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 2.94,
-  "adr_pct": 8.93,
-  "avg_volume": 2324945.0,
-  "criteria": [
-   "nahe_ausbruch:-0.3%",
-   "trend_intakt",
-   "rel_staerke:+22pp"
-  ],
-  "name": "Alector, Inc."
- },
- {
-  "ticker": "HTHT",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 55.78,
-  "adr_pct": 2.48,
-  "avg_volume": 2318200.0,
-  "criteria": [
-   "nahe_ausbruch:-4.2%",
-   "trend_intakt",
-   "rel_staerke:+24pp"
-  ],
-  "name": "H World Group Limited"
- },
- {
-  "ticker": "ADP",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 319.92,
-  "adr_pct": 1.93,
-  "avg_volume": 2315260.0,
-  "criteria": [
-   "nahe_ausbruch:-0.9%",
-   "trend_intakt",
-   "rel_staerke:+23pp"
-  ],
-  "name": "Automatic Data Processing, Inc."
  },
  {
   "ticker": "TGTX",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 71.24,
-  "adr_pct": 5.72,
-  "avg_volume": 2314225.0,
+  "breakout_level": 71.65,
+  "adr_pct": 5.66,
+  "avg_volume": 2270730.0,
   "criteria": [
-   "nahe_ausbruch:-1.2%",
+   "nahe_ausbruch:-1.6%",
    "trend_intakt",
-   "rel_staerke:+30pp"
+   "rel_staerke:+32pp"
   ],
   "name": "TG Therapeutics, Inc."
  },
@@ -1097,12 +987,12 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 32.21,
-  "adr_pct": 5.93,
-  "avg_volume": 2305665.0,
+  "adr_pct": 5.8,
+  "avg_volume": 2265980.0,
   "criteria": [
-   "nahe_ausbruch:-2.6%",
+   "nahe_ausbruch:-3.3%",
    "trend_intakt",
-   "rel_staerke:+32pp"
+   "rel_staerke:+31pp"
   ],
   "name": "Adaptive Biotechnologies Corporation"
  },
@@ -1111,86 +1001,86 @@
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 533.94,
-  "adr_pct": 1.85,
-  "avg_volume": 2255400.0,
+  "breakout_level": 532.307,
+  "adr_pct": 1.84,
+  "avg_volume": 2234525.0,
   "criteria": [
-   "nahe_ausbruch:-2.0%",
+   "nahe_ausbruch:-0.8%",
    "trend_intakt",
-   "rel_staerke:+15pp"
+   "rel_staerke:+17pp"
   ],
   "name": "Linde plc"
  },
  {
-  "ticker": "RZLT",
+  "ticker": "EVRG",
   "market": "us",
-  "liste": "spekulativ",
+  "liste": "konservativ",
   "score": 65,
-  "breakout_level": 4.97,
-  "adr_pct": 9.36,
-  "avg_volume": 2167710.0,
+  "breakout_level": 88.95,
+  "adr_pct": 1.5,
+  "avg_volume": 2207660.0,
   "criteria": [
-   "nahe_ausbruch:-3.4%",
+   "nahe_ausbruch:-0.8%",
    "trend_intakt",
    "rel_staerke:+13pp"
   ],
-  "name": "Rezolute, Inc."
+  "name": "Evergy, Inc."
+ },
+ {
+  "ticker": "ADP",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 319.92,
+  "adr_pct": 1.85,
+  "avg_volume": 2201800.0,
+  "criteria": [
+   "nahe_ausbruch:-1.5%",
+   "trend_intakt",
+   "rel_staerke:+23pp"
+  ],
+  "name": "Automatic Data Processing, Inc."
+ },
+ {
+  "ticker": "EYE",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 19.33,
+  "adr_pct": 5.83,
+  "avg_volume": 2148840.0,
+  "criteria": [
+   "nahe_ausbruch:-4.8%",
+   "trend_intakt",
+   "rel_staerke:+10pp"
+  ],
+  "name": "National Vision Holdings, Inc."
  },
  {
   "ticker": "WMG",
   "market": "us",
-  "liste": "spekulativ",
+  "liste": "konservativ",
   "score": 65,
   "breakout_level": 33.4893,
-  "adr_pct": 3.01,
-  "avg_volume": 2157985.0,
+  "adr_pct": 2.92,
+  "avg_volume": 2148790.0,
   "criteria": [
-   "nahe_ausbruch:-1.8%",
+   "nahe_ausbruch:-2.7%",
    "trend_intakt",
-   "rel_staerke:+22pp"
+   "rel_staerke:+19pp"
   ],
   "name": "Warner Music Group Corp."
- },
- {
-  "ticker": "TTEC",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 3.89,
-  "adr_pct": 11.16,
-  "avg_volume": 2140310.0,
-  "criteria": [
-   "nahe_ausbruch:0.0%",
-   "trend_intakt",
-   "rel_staerke:+194pp"
-  ],
-  "name": "TTEC Holdings, Inc."
- },
- {
-  "ticker": "AHCO",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 7.995,
-  "adr_pct": 5.2,
-  "avg_volume": 2135055.0,
-  "criteria": [
-   "nahe_ausbruch:-3.1%",
-   "trend_intakt",
-   "rel_staerke:+29pp"
-  ],
-  "name": "AdaptHealth Corp."
  },
  {
   "ticker": "AMPL",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 19.47,
-  "adr_pct": 5.78,
-  "avg_volume": 2113565.0,
+  "breakout_level": 19.74,
+  "adr_pct": 5.76,
+  "avg_volume": 2046845.0,
   "criteria": [
-   "nahe_ausbruch:0.6%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
    "rel_staerke:+60pp"
   ],
@@ -1202,12 +1092,12 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 180.0,
-  "adr_pct": 6.48,
-  "avg_volume": 1993045.0,
+  "adr_pct": 6.29,
+  "avg_volume": 1989965.0,
   "criteria": [
-   "nahe_ausbruch:-1.0%",
+   "nahe_ausbruch:-0.7%",
    "trend_intakt",
-   "rel_staerke:+57pp"
+   "rel_staerke:+58pp"
   ],
   "name": "Kymera Therapeutics, Inc."
  },
@@ -1216,45 +1106,15 @@
   "market": "us",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 321.39,
-  "adr_pct": 1.94,
-  "avg_volume": 1990030.0,
+  "breakout_level": 324.28,
+  "adr_pct": 1.89,
+  "avg_volume": 1964805.0,
   "criteria": [
-   "nahe_ausbruch:0.7%",
-   "trend_intakt",
-   "rel_staerke:+20pp"
-  ],
-  "name": "CME Group Inc."
- },
- {
-  "ticker": "STGW",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 12.26,
-  "adr_pct": 4.76,
-  "avg_volume": 1964160.0,
-  "criteria": [
-   "nahe_ausbruch:-4.2%",
-   "trend_intakt",
-   "rel_staerke:+39pp"
-  ],
-  "name": "Stagwell Inc."
- },
- {
-  "ticker": "LILAK",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 10.42,
-  "adr_pct": 5.17,
-  "avg_volume": 1953440.0,
-  "criteria": [
-   "nahe_ausbruch:-4.8%",
+   "nahe_ausbruch:-2.2%",
    "trend_intakt",
    "rel_staerke:+18pp"
   ],
-  "name": "Liberty Latin America Ltd."
+  "name": "CME Group Inc."
  },
  {
   "ticker": "SONO",
@@ -1262,29 +1122,29 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 19.54,
-  "adr_pct": 5.24,
-  "avg_volume": 1932400.0,
+  "adr_pct": 5.14,
+  "avg_volume": 1904915.0,
   "criteria": [
-   "nahe_ausbruch:-3.2%",
+   "nahe_ausbruch:-4.5%",
    "trend_intakt",
-   "rel_staerke:+34pp"
+   "rel_staerke:+31pp"
   ],
   "name": "Sonos, Inc."
  },
  {
-  "ticker": "RYTM",
+  "ticker": "AHCO",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 122.0,
-  "adr_pct": 6.02,
-  "avg_volume": 1844255.0,
+  "breakout_level": 7.995,
+  "adr_pct": 4.58,
+  "avg_volume": 1868985.0,
   "criteria": [
-   "nahe_ausbruch:-1.7%",
+   "nahe_ausbruch:-3.2%",
    "trend_intakt",
-   "rel_staerke:+21pp"
+   "rel_staerke:+39pp"
   ],
-  "name": "Rhythm Pharmaceuticals, Inc."
+  "name": "AdaptHealth Corp."
  },
  {
   "ticker": "EXLS",
@@ -1293,131 +1153,86 @@
   "score": 65,
   "breakout_level": 45.77,
   "adr_pct": 2.62,
-  "avg_volume": 1777190.0,
+  "avg_volume": 1753145.0,
   "criteria": [
-   "nahe_ausbruch:-2.3%",
+   "nahe_ausbruch:-1.4%",
    "trend_intakt",
-   "rel_staerke:+29pp"
+   "rel_staerke:+32pp"
   ],
   "name": "ExlService Holdings, Inc."
- },
- {
-  "ticker": "EXTR",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 27.92,
-  "adr_pct": 5.24,
-  "avg_volume": 1756550.0,
-  "criteria": [
-   "nahe_ausbruch:-1.1%",
-   "trend_intakt",
-   "rel_staerke:+31pp"
-  ],
-  "name": "Extreme Networks, Inc."
- },
- {
-  "ticker": "CRCT",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 9.7,
-  "adr_pct": 6.23,
-  "avg_volume": 1728945.0,
-  "criteria": [
-   "nahe_ausbruch:-4.9%",
-   "trend_intakt",
-   "rel_staerke:+73pp"
-  ],
-  "name": "Cricut, Inc."
- },
- {
-  "ticker": "CCEP",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 118.8,
-  "adr_pct": 1.85,
-  "avg_volume": 1721005.0,
-  "criteria": [
-   "nahe_ausbruch:-0.3%",
-   "trend_intakt",
-   "rel_staerke:+16pp"
-  ],
-  "name": "Coca-Cola Europacific Partners plc"
- },
- {
-  "ticker": "HLT",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 381.1849,
-  "adr_pct": 2.13,
-  "avg_volume": 1709760.0,
-  "criteria": [
-   "nahe_ausbruch:-2.0%",
-   "trend_intakt",
-   "rel_staerke:+26pp"
-  ],
-  "name": "Hilton Worldwide Holdings Inc."
  },
  {
   "ticker": "EWTX",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 49.85,
-  "adr_pct": 7.1,
-  "avg_volume": 1701255.0,
+  "breakout_level": 49.915,
+  "adr_pct": 7.03,
+  "avg_volume": 1732065.0,
   "criteria": [
-   "nahe_ausbruch:-1.8%",
+   "nahe_ausbruch:-2.6%",
    "trend_intakt",
    "rel_staerke:+15pp"
   ],
   "name": "Edgewise Therapeutics, Inc."
  },
  {
-  "ticker": "PRVA",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 26.28,
-  "adr_pct": 3.82,
-  "avg_volume": 1685350.0,
-  "criteria": [
-   "nahe_ausbruch:-0.1%",
-   "trend_intakt",
-   "rel_staerke:+30pp"
-  ],
-  "name": "Privia Health Group, Inc."
- },
- {
   "ticker": "GDYN",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 14.58,
-  "adr_pct": 4.67,
-  "avg_volume": 1652890.0,
+  "breakout_level": 14.7,
+  "adr_pct": 4.77,
+  "avg_volume": 1729670.0,
   "criteria": [
    "nahe_ausbruch:0.1%",
    "trend_intakt",
-   "rel_staerke:+89pp"
+   "rel_staerke:+91pp"
   ],
   "name": "Grid Dynamics Holdings, Inc."
+ },
+ {
+  "ticker": "RPD",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 17.98,
+  "adr_pct": 7.96,
+  "avg_volume": 1614140.0,
+  "criteria": [
+   "nahe_ausbruch:0.9%",
+   "trend_intakt",
+   "rel_staerke:+75pp"
+  ],
+  "name": "Rapid7, Inc."
+ },
+ {
+  "ticker": "RYTM",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 122.0,
+  "adr_pct": 4.96,
+  "avg_volume": 1610015.0,
+  "criteria": [
+   "nahe_ausbruch:-1.3%",
+   "trend_intakt",
+   "rel_staerke:+22pp"
+  ],
+  "name": "Rhythm Pharmaceuticals, Inc."
  },
  {
   "ticker": "ALKS",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 51.73,
-  "adr_pct": 3.98,
-  "avg_volume": 1639175.0,
+  "breakout_level": 52.3,
+  "adr_pct": 3.9,
+  "avg_volume": 1600455.0,
   "criteria": [
-   "nahe_ausbruch:0.4%",
+   "nahe_ausbruch:0.7%",
    "trend_intakt",
-   "rel_staerke:+18pp"
+   "rel_staerke:+19pp"
   ],
   "name": "Alkermes plc"
  },
@@ -1428,28 +1243,13 @@
   "score": 65,
   "breakout_level": 19.36,
   "adr_pct": 4.16,
-  "avg_volume": 1615540.0,
+  "avg_volume": 1597905.0,
   "criteria": [
-   "nahe_ausbruch:-3.3%",
+   "nahe_ausbruch:-3.8%",
    "trend_intakt",
-   "rel_staerke:+48pp"
+   "rel_staerke:+54pp"
   ],
   "name": "Vertex, Inc."
- },
- {
-  "ticker": "RPD",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 17.82,
-  "adr_pct": 8.08,
-  "avg_volume": 1603460.0,
-  "criteria": [
-   "nahe_ausbruch:-1.1%",
-   "trend_intakt",
-   "rel_staerke:+72pp"
-  ],
-  "name": "Rapid7, Inc."
  },
  {
   "ticker": "MAR",
@@ -1457,14 +1257,104 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 431.1897,
-  "adr_pct": 2.18,
-  "avg_volume": 1582070.0,
+  "adr_pct": 2.1,
+  "avg_volume": 1540725.0,
   "criteria": [
-   "nahe_ausbruch:-0.9%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+34pp"
+   "rel_staerke:+31pp"
   ],
   "name": "Marriott International"
+ },
+ {
+  "ticker": "AXGN",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 64.87,
+  "adr_pct": 4.79,
+  "avg_volume": 1520050.0,
+  "criteria": [
+   "nahe_ausbruch:-2.8%",
+   "trend_intakt",
+   "rel_staerke:+36pp"
+  ],
+  "name": "Axogen, Inc."
+ },
+ {
+  "ticker": "FWRG",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 14.0,
+  "adr_pct": 5.06,
+  "avg_volume": 1447680.0,
+  "criteria": [
+   "nahe_ausbruch:-3.9%",
+   "trend_intakt",
+   "rel_staerke:+22pp"
+  ],
+  "name": "First Watch Restaurant Group, Inc."
+ },
+ {
+  "ticker": "UPBD",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 29.51,
+  "adr_pct": 4.42,
+  "avg_volume": 1441315.0,
+  "criteria": [
+   "nahe_ausbruch:0.4%",
+   "trend_intakt",
+   "rel_staerke:+71pp"
+  ],
+  "name": "Upbound Group, Inc."
+ },
+ {
+  "ticker": "PRCH",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 22.66,
+  "adr_pct": 4.91,
+  "avg_volume": 1439560.0,
+  "criteria": [
+   "nahe_ausbruch:-3.8%",
+   "trend_intakt",
+   "rel_staerke:+36pp"
+  ],
+  "name": "Porch Group, Inc."
+ },
+ {
+  "ticker": "VERA",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 36.94,
+  "adr_pct": 6.01,
+  "avg_volume": 1439325.0,
+  "criteria": [
+   "nahe_ausbruch:-1.7%",
+   "trend_intakt",
+   "rel_staerke:+11pp"
+  ],
+  "name": "Vera Therapeutics, Inc."
+ },
+ {
+  "ticker": "CTKB",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 6.84,
+  "adr_pct": 5.75,
+  "avg_volume": 1431925.0,
+  "criteria": [
+   "nahe_ausbruch:-2.6%",
+   "trend_intakt",
+   "rel_staerke:+44pp"
+  ],
+  "name": "Cytek Biosciences, Inc."
  },
  {
   "ticker": "CDW",
@@ -1472,44 +1362,29 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 180.43,
-  "adr_pct": 4.91,
-  "avg_volume": 1517710.0,
+  "adr_pct": 4.82,
+  "avg_volume": 1420200.0,
   "criteria": [
-   "nahe_ausbruch:-4.0%",
+   "nahe_ausbruch:0.4%",
    "trend_intakt",
-   "rel_staerke:+24pp"
+   "rel_staerke:+31pp"
   ],
   "name": "CDW Corporation"
  },
  {
-  "ticker": "TLS",
+  "ticker": "XNCR",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 9.065,
-  "adr_pct": 7.64,
-  "avg_volume": 1490775.0,
+  "breakout_level": 42.95,
+  "adr_pct": 5.4,
+  "avg_volume": 1380720.0,
   "criteria": [
-   "nahe_ausbruch:-3.9%",
+   "nahe_ausbruch:-4.7%",
    "trend_intakt",
-   "rel_staerke:+90pp"
+   "rel_staerke:+67pp"
   ],
-  "name": "Telos Corporation"
- },
- {
-  "ticker": "PRCT",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 26.54,
-  "adr_pct": 6.45,
-  "avg_volume": 1468815.0,
-  "criteria": [
-   "nahe_ausbruch:0.0%",
-   "trend_intakt",
-   "rel_staerke:+28pp"
-  ],
-  "name": "PROCEPT BioRobotics Corporation"
+  "name": "Xencor, Inc."
  },
  {
   "ticker": "TW",
@@ -1518,221 +1393,26 @@
   "score": 65,
   "breakout_level": 134.4431,
   "adr_pct": 2.06,
-  "avg_volume": 1296230.0,
+  "avg_volume": 1272230.0,
   "criteria": [
    "nahe_ausbruch:-1.9%",
    "trend_intakt",
-   "rel_staerke:+32pp"
+   "rel_staerke:+31pp"
   ],
   "name": "Tradeweb Markets Inc."
  },
  {
-  "ticker": "TXRH",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 198.0515,
-  "adr_pct": 2.92,
-  "avg_volume": 1035270.0,
-  "criteria": [
-   "nahe_ausbruch:-3.2%",
-   "trend_intakt",
-   "rel_staerke:+9pp"
-  ],
-  "name": "Texas Roadhouse, Inc."
- },
- {
-  "ticker": "ROP",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 507.24,
-  "adr_pct": 2.24,
-  "avg_volume": 902420.0,
-  "criteria": [
-   "nahe_ausbruch:-3.7%",
-   "trend_intakt",
-   "rel_staerke:+27pp"
-  ],
-  "name": "Roper Technologies, Inc."
- },
- {
-  "ticker": "JKHY",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 185.02,
-  "adr_pct": 2.98,
-  "avg_volume": 823210.0,
-  "criteria": [
-   "nahe_ausbruch:-2.3%",
-   "trend_intakt",
-   "rel_staerke:+17pp"
-  ],
-  "name": "Jack Henry & Associates, Inc."
- },
- {
-  "ticker": "DPZ",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 365.5,
-  "adr_pct": 2.56,
-  "avg_volume": 670535.0,
-  "criteria": [
-   "nahe_ausbruch:-3.9%",
-   "trend_intakt",
-   "rel_staerke:+9pp"
-  ],
-  "name": "Domino's Pizza Inc"
- },
- {
-  "ticker": "MANH",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 263.47,
-  "adr_pct": 2.61,
-  "avg_volume": 658875.0,
-  "criteria": [
-   "nahe_ausbruch:-2.0%",
-   "trend_intakt",
-   "rel_staerke:+28pp"
-  ],
-  "name": "Manhattan Associates, Inc."
- },
- {
-  "ticker": "CINF",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 195.72,
-  "adr_pct": 1.73,
-  "avg_volume": 594295.0,
-  "criteria": [
-   "nahe_ausbruch:-3.2%",
-   "trend_intakt",
-   "rel_staerke:+16pp"
-  ],
-  "name": "Cincinnati Financial Corporation"
- },
- {
-  "ticker": "IDXX",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 734.13,
-  "adr_pct": 3.0,
-  "avg_volume": 588615.0,
-  "criteria": [
-   "nahe_ausbruch:-1.8%",
-   "trend_intakt",
-   "rel_staerke:+42pp"
-  ],
-  "name": "IDEXX Laboratories, Inc."
- },
- {
-  "ticker": "WTW",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 360.22,
-  "adr_pct": 2.57,
-  "avg_volume": 550695.0,
-  "criteria": [
-   "nahe_ausbruch:-1.7%",
-   "trend_intakt",
-   "rel_staerke:+13pp"
-  ],
-  "name": "Willis Towers Watson Public Limited Company"
- },
- {
-  "ticker": "ITRI",
-  "market": "us",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 104.38,
-  "adr_pct": 2.92,
-  "avg_volume": 532710.0,
-  "criteria": [
-   "nahe_ausbruch:-1.0%",
-   "trend_intakt",
-   "rel_staerke:+11pp"
-  ],
-  "name": "Itron, Inc."
- },
- {
-  "ticker": "UPBD",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 29.16,
-  "adr_pct": 4.51,
-  "avg_volume": 1462270.0,
-  "criteria": [
-   "nahe_ausbruch:0.8%",
-   "trend_intakt",
-   "rel_staerke:+67pp"
-  ],
-  "name": "Upbound Group, Inc."
- },
- {
-  "ticker": "CTKB",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 6.769,
-  "adr_pct": 5.68,
-  "avg_volume": 1461235.0,
-  "criteria": [
-   "nahe_ausbruch:0.8%",
-   "trend_intakt",
-   "rel_staerke:+51pp"
-  ],
-  "name": "Cytek Biosciences, Inc."
- },
- {
-  "ticker": "PRCH",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 22.66,
-  "adr_pct": 4.93,
-  "avg_volume": 1452190.0,
-  "criteria": [
-   "nahe_ausbruch:-1.8%",
-   "trend_intakt",
-   "rel_staerke:+37pp"
-  ],
-  "name": "Porch Group, Inc."
- },
- {
-  "ticker": "OLLI",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 99.66,
-  "adr_pct": 4.38,
-  "avg_volume": 1364260.0,
-  "criteria": [
-   "nahe_ausbruch:-4.7%",
-   "trend_intakt",
-   "rel_staerke:+27pp"
-  ],
-  "name": "Ollie's Bargain Outlet Holdings, Inc."
- },
- {
   "ticker": "REYN",
   "market": "us",
-  "liste": "spekulativ",
+  "liste": "konservativ",
   "score": 65,
   "breakout_level": 26.3236,
-  "adr_pct": 3.41,
-  "avg_volume": 1307755.0,
+  "adr_pct": 2.82,
+  "avg_volume": 1225820.0,
   "criteria": [
-   "nahe_ausbruch:-2.9%",
+   "nahe_ausbruch:-1.6%",
    "trend_intakt",
-   "rel_staerke:+21pp"
+   "rel_staerke:+24pp"
   ],
   "name": "Reynolds Consumer Products Inc."
  },
@@ -1742,59 +1422,14 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 44.95,
-  "adr_pct": 3.76,
-  "avg_volume": 1274455.0,
+  "adr_pct": 3.44,
+  "avg_volume": 1192050.0,
   "criteria": [
-   "nahe_ausbruch:-3.1%",
+   "nahe_ausbruch:-3.9%",
    "trend_intakt",
-   "rel_staerke:+17pp"
+   "rel_staerke:+18pp"
   ],
   "name": "People Incorporated"
- },
- {
-  "ticker": "CHKP",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 170.57,
-  "adr_pct": 3.48,
-  "avg_volume": 1273580.0,
-  "criteria": [
-   "nahe_ausbruch:-4.6%",
-   "trend_intakt",
-   "rel_staerke:+26pp"
-  ],
-  "name": "Check Point Software Technologies Ltd."
- },
- {
-  "ticker": "EMBC",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 8.315,
-  "adr_pct": 7.39,
-  "avg_volume": 1261855.0,
-  "criteria": [
-   "nahe_ausbruch:-3.4%",
-   "trend_intakt",
-   "rel_staerke:+48pp"
-  ],
-  "name": "Embecta Corp."
- },
- {
-  "ticker": "TMDX",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 99.0,
-  "adr_pct": 5.88,
-  "avg_volume": 1223530.0,
-  "criteria": [
-   "nahe_ausbruch:-2.6%",
-   "trend_intakt",
-   "rel_staerke:+13pp"
-  ],
-  "name": "TransMedics Group, Inc."
  },
  {
   "ticker": "PGNY",
@@ -1802,14 +1437,254 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 37.21,
-  "adr_pct": 3.45,
-  "avg_volume": 1201490.0,
+  "adr_pct": 3.25,
+  "avg_volume": 1177690.0,
   "criteria": [
-   "nahe_ausbruch:-1.5%",
+   "nahe_ausbruch:-1.2%",
    "trend_intakt",
    "rel_staerke:+39pp"
   ],
   "name": "Progyny, Inc."
+ },
+ {
+  "ticker": "EDHL",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 7.98,
+  "adr_pct": 4.29,
+  "avg_volume": 1167710.0,
+  "criteria": [
+   "nahe_ausbruch:-4.5%",
+   "trend_intakt",
+   "rel_staerke:+98pp"
+  ],
+  "name": "Everbright Digital Holding Limited"
+ },
+ {
+  "ticker": "VRSN",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 338.28,
+  "adr_pct": 2.68,
+  "avg_volume": 1038545.0,
+  "criteria": [
+   "nahe_ausbruch:-3.5%",
+   "trend_intakt",
+   "rel_staerke:+17pp"
+  ],
+  "name": "VeriSign, Inc."
+ },
+ {
+  "ticker": "TXRH",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 198.0515,
+  "adr_pct": 2.88,
+  "avg_volume": 1009040.0,
+  "criteria": [
+   "nahe_ausbruch:-1.3%",
+   "trend_intakt",
+   "rel_staerke:+13pp"
+  ],
+  "name": "Texas Roadhouse, Inc."
+ },
+ {
+  "ticker": "ROP",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 507.24,
+  "adr_pct": 2.19,
+  "avg_volume": 840040.0,
+  "criteria": [
+   "nahe_ausbruch:-4.3%",
+   "trend_intakt",
+   "rel_staerke:+28pp"
+  ],
+  "name": "Roper Technologies, Inc."
+ },
+ {
+  "ticker": "CAE",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 30.34,
+  "adr_pct": 2.8,
+  "avg_volume": 709295.0,
+  "criteria": [
+   "nahe_ausbruch:-4.8%",
+   "trend_intakt",
+   "rel_staerke:+23pp"
+  ],
+  "name": "CAE Inc"
+ },
+ {
+  "ticker": "DPZ",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 365.5,
+  "adr_pct": 2.47,
+  "avg_volume": 652720.0,
+  "criteria": [
+   "nahe_ausbruch:-2.5%",
+   "trend_intakt",
+   "rel_staerke:+15pp"
+  ],
+  "name": "Domino's Pizza Inc"
+ },
+ {
+  "ticker": "MANH",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 263.47,
+  "adr_pct": 2.67,
+  "avg_volume": 636375.0,
+  "criteria": [
+   "nahe_ausbruch:-2.6%",
+   "trend_intakt",
+   "rel_staerke:+28pp"
+  ],
+  "name": "Manhattan Associates, Inc."
+ },
+ {
+  "ticker": "IDXX",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 734.13,
+  "adr_pct": 2.85,
+  "avg_volume": 543730.0,
+  "criteria": [
+   "nahe_ausbruch:-3.0%",
+   "trend_intakt",
+   "rel_staerke:+41pp"
+  ],
+  "name": "IDEXX Laboratories, Inc."
+ },
+ {
+  "ticker": "WTW",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 360.22,
+  "adr_pct": 2.5,
+  "avg_volume": 532870.0,
+  "criteria": [
+   "nahe_ausbruch:-1.9%",
+   "trend_intakt",
+   "rel_staerke:+16pp"
+  ],
+  "name": "Willis Towers Watson Public Limited Company"
+ },
+ {
+  "ticker": "ALRM",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 69.395,
+  "adr_pct": 2.82,
+  "avg_volume": 462660.0,
+  "criteria": [
+   "nahe_ausbruch:-3.2%",
+   "trend_intakt",
+   "rel_staerke:+25pp"
+  ],
+  "name": "Alarm.com Holdings, Inc."
+ },
+ {
+  "ticker": "EXPO",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 93.79,
+  "adr_pct": 2.37,
+  "avg_volume": 400090.0,
+  "criteria": [
+   "nahe_ausbruch:-1.2%",
+   "trend_intakt",
+   "rel_staerke:+40pp"
+  ],
+  "name": "Exponent, Inc."
+ },
+ {
+  "ticker": "CASY",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 722.96,
+  "adr_pct": 2.74,
+  "avg_volume": 393100.0,
+  "criteria": [
+   "nahe_ausbruch:-1.7%",
+   "trend_intakt",
+   "rel_staerke:+16pp"
+  ],
+  "name": "Caseys General Stores, Inc."
+ },
+ {
+  "ticker": "ONC",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 438.88,
+  "adr_pct": 2.36,
+  "avg_volume": 387615.0,
+  "criteria": [
+   "nahe_ausbruch:0.0%",
+   "trend_intakt",
+   "rel_staerke:+28pp"
+  ],
+  "name": "BeOne Medicines Ltd."
+ },
+ {
+  "ticker": "FIZZ",
+  "market": "us",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 38.45,
+  "adr_pct": 2.73,
+  "avg_volume": 315470.0,
+  "criteria": [
+   "nahe_ausbruch:-0.9%",
+   "trend_intakt",
+   "rel_staerke:+28pp"
+  ],
+  "name": "National Beverage Corp."
+ },
+ {
+  "ticker": "TMDX",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 99.0,
+  "adr_pct": 5.7,
+  "avg_volume": 1140365.0,
+  "criteria": [
+   "nahe_ausbruch:-3.3%",
+   "trend_intakt",
+   "rel_staerke:+14pp"
+  ],
+  "name": "TransMedics Group, Inc."
+ },
+ {
+  "ticker": "PTRN",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 24.32,
+  "adr_pct": 6.71,
+  "avg_volume": 1123375.0,
+  "criteria": [
+   "nahe_ausbruch:-4.2%",
+   "trend_intakt",
+   "rel_staerke:+22pp"
+  ],
+  "name": "Pattern Group Inc."
  },
  {
   "ticker": "CROX",
@@ -1817,59 +1692,14 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 167.67,
-  "adr_pct": 3.46,
-  "avg_volume": 1152060.0,
+  "adr_pct": 3.43,
+  "avg_volume": 1111820.0,
   "criteria": [
-   "nahe_ausbruch:-2.5%",
+   "nahe_ausbruch:-1.8%",
    "trend_intakt",
-   "rel_staerke:+46pp"
+   "rel_staerke:+51pp"
   ],
   "name": "Crocs, Inc."
- },
- {
-  "ticker": "TLN",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 392.2,
-  "adr_pct": 4.64,
-  "avg_volume": 1108850.0,
-  "criteria": [
-   "nahe_ausbruch:-1.6%",
-   "trend_intakt",
-   "rel_staerke:+22pp"
-  ],
-  "name": "Talen Energy Corporation"
- },
- {
-  "ticker": "SWIM",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 8.805,
-  "adr_pct": 4.29,
-  "avg_volume": 1107345.0,
-  "criteria": [
-   "nahe_ausbruch:0.3%",
-   "trend_intakt",
-   "rel_staerke:+34pp"
-  ],
-  "name": "Latham Group, Inc."
- },
- {
-  "ticker": "BIIB",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 269.98,
-  "adr_pct": 3.16,
-  "avg_volume": 1103005.0,
-  "criteria": [
-   "nahe_ausbruch:-3.8%",
-   "trend_intakt",
-   "rel_staerke:+26pp"
-  ],
-  "name": "Biogen Inc."
  },
  {
   "ticker": "FOX",
@@ -1877,89 +1707,59 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 62.47,
-  "adr_pct": 3.46,
-  "avg_volume": 1095570.0,
+  "adr_pct": 3.4,
+  "avg_volume": 1084655.0,
   "criteria": [
-   "nahe_ausbruch:-2.5%",
+   "nahe_ausbruch:-3.7%",
    "trend_intakt",
    "rel_staerke:+8pp"
   ],
   "name": "Fox Corporation"
  },
  {
-  "ticker": "SYRE",
+  "ticker": "MPWR",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 110.64,
-  "adr_pct": 5.86,
-  "avg_volume": 1058295.0,
+  "breakout_level": 1513.49,
+  "adr_pct": 6.89,
+  "avg_volume": 1072940.0,
   "criteria": [
-   "nahe_ausbruch:-3.9%",
+   "nahe_ausbruch:-3.7%",
    "trend_intakt",
-   "rel_staerke:+21pp"
+   "rel_staerke:+24pp"
   ],
-  "name": "Spyre Therapeutics, Inc."
+  "name": "Monolithic Power Systems, Inc."
  },
  {
-  "ticker": "CRTO",
+  "ticker": "SWIM",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 21.5,
-  "adr_pct": 6.58,
-  "avg_volume": 1012430.0,
+  "breakout_level": 8.895,
+  "adr_pct": 4.1,
+  "avg_volume": 1033645.0,
   "criteria": [
-   "nahe_ausbruch:-4.7%",
+   "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+19pp"
+   "rel_staerke:+37pp"
   ],
-  "name": "Criteo S.A."
+  "name": "Latham Group, Inc."
  },
  {
   "ticker": "APPN",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 57.26,
-  "adr_pct": 6.03,
-  "avg_volume": 1009910.0,
+  "breakout_level": 57.9,
+  "adr_pct": 6.13,
+  "avg_volume": 995425.0,
   "criteria": [
-   "nahe_ausbruch:0.8%",
+   "nahe_ausbruch:-2.7%",
    "trend_intakt",
-   "rel_staerke:+70pp"
+   "rel_staerke:+67pp"
   ],
   "name": "Appian Corporation"
- },
- {
-  "ticker": "STOK",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 38.4,
-  "adr_pct": 5.76,
-  "avg_volume": 998205.0,
-  "criteria": [
-   "nahe_ausbruch:-0.8%",
-   "trend_intakt",
-   "rel_staerke:+30pp"
-  ],
-  "name": "Stoke Therapeutics, Inc."
- },
- {
-  "ticker": "VCEL",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 62.29,
-  "adr_pct": 4.25,
-  "avg_volume": 981440.0,
-  "criteria": [
-   "nahe_ausbruch:-0.6%",
-   "trend_intakt",
-   "rel_staerke:+62pp"
-  ],
-  "name": "Vericel Corporation"
  },
  {
   "ticker": "AZTA",
@@ -1967,164 +1767,149 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 51.46,
-  "adr_pct": 5.85,
-  "avg_volume": 970145.0,
+  "adr_pct": 5.76,
+  "avg_volume": 952200.0,
   "criteria": [
-   "nahe_ausbruch:-4.5%",
+   "nahe_ausbruch:-4.2%",
    "trend_intakt",
-   "rel_staerke:+63pp"
+   "rel_staerke:+67pp"
   ],
   "name": "Azenta, Inc."
  },
  {
-  "ticker": "REGN",
+  "ticker": "VCEL",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 999.49,
-  "adr_pct": 3.28,
-  "avg_volume": 957570.0,
+  "breakout_level": 62.41,
+  "adr_pct": 4.04,
+  "avg_volume": 925530.0,
   "criteria": [
-   "nahe_ausbruch:-0.1%",
+   "nahe_ausbruch:-1.2%",
    "trend_intakt",
-   "rel_staerke:+27pp"
+   "rel_staerke:+61pp"
   ],
-  "name": "Regeneron Pharmaceuticals, Inc."
+  "name": "Vericel Corporation"
  },
  {
-  "ticker": "PUBM",
+  "ticker": "JBIO",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 21.69,
-  "adr_pct": 6.64,
-  "avg_volume": 936030.0,
+  "breakout_level": 19.53,
+  "adr_pct": 7.43,
+  "avg_volume": 923655.0,
   "criteria": [
-   "nahe_ausbruch:-4.6%",
+   "nahe_ausbruch:-0.3%",
    "trend_intakt",
-   "rel_staerke:+31pp"
+   "rel_staerke:+5pp"
   ],
-  "name": "PubMatic, Inc."
+  "name": "Jade Biosciences, Inc."
  },
  {
   "ticker": "WWD",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 369.37,
-  "adr_pct": 4.37,
-  "avg_volume": 934350.0,
+  "breakout_level": 372.42,
+  "adr_pct": 4.15,
+  "avg_volume": 919890.0,
   "criteria": [
-   "nahe_ausbruch:-1.2%",
+   "nahe_ausbruch:-0.0%",
    "trend_intakt",
-   "rel_staerke:+11pp"
+   "rel_staerke:+13pp"
   ],
   "name": "Woodward, Inc."
  },
  {
-  "ticker": "SBGI",
+  "ticker": "REGN",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 17.0,
-  "adr_pct": 5.4,
-  "avg_volume": 883250.0,
+  "breakout_level": 1013.73,
+  "adr_pct": 3.02,
+  "avg_volume": 919255.0,
   "criteria": [
-   "nahe_ausbruch:-2.8%",
+   "nahe_ausbruch:-1.2%",
    "trend_intakt",
-   "rel_staerke:+25pp"
+   "rel_staerke:+27pp"
   ],
-  "name": "Sinclair, Inc."
- },
- {
-  "ticker": "KOD",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 120.5,
-  "adr_pct": 6.67,
-  "avg_volume": 831105.0,
-  "criteria": [
-   "nahe_ausbruch:-0.1%",
-   "trend_intakt",
-   "rel_staerke:+247pp"
-  ],
-  "name": "Kodiak Sciences Inc"
- },
- {
-  "ticker": "SIBN",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 25.92,
-  "adr_pct": 4.31,
-  "avg_volume": 830230.0,
-  "criteria": [
-   "nahe_ausbruch:0.7%",
-   "trend_intakt",
-   "rel_staerke:+44pp"
-  ],
-  "name": "SI-BONE, Inc."
+  "name": "Regeneron Pharmaceuticals, Inc."
  },
  {
   "ticker": "OSW",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 32.9832,
-  "adr_pct": 3.4,
-  "avg_volume": 823020.0,
+  "breakout_level": 33.14,
+  "adr_pct": 3.31,
+  "avg_volume": 809420.0,
   "criteria": [
-   "nahe_ausbruch:-2.1%",
+   "nahe_ausbruch:-1.8%",
    "trend_intakt",
-   "rel_staerke:+50pp"
+   "rel_staerke:+49pp"
   ],
   "name": "OneSpaWorld Holdings Limited"
  },
  {
-  "ticker": "LIVN",
+  "ticker": "KOD",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 99.38,
-  "adr_pct": 3.47,
-  "avg_volume": 807285.0,
+  "breakout_level": 121.65,
+  "adr_pct": 6.52,
+  "avg_volume": 803640.0,
   "criteria": [
-   "nahe_ausbruch:-2.2%",
+   "nahe_ausbruch:-0.4%",
    "trend_intakt",
-   "rel_staerke:+24pp"
+   "rel_staerke:+262pp"
   ],
-  "name": "LivaNova PLC"
+  "name": "Kodiak Sciences Inc"
  },
  {
-  "ticker": "IRON",
+  "ticker": "SWBI",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 91.41,
-  "adr_pct": 4.72,
-  "avg_volume": 788590.0,
+  "breakout_level": 16.73,
+  "adr_pct": 4.24,
+  "avg_volume": 796105.0,
   "criteria": [
-   "nahe_ausbruch:-2.0%",
+   "nahe_ausbruch:-1.8%",
    "trend_intakt",
-   "rel_staerke:+20pp"
+   "rel_staerke:+27pp"
   ],
-  "name": "Disc Medicine, Inc."
+  "name": "Smith & Wesson Brands, Inc."
  },
  {
-  "ticker": "CBRL",
+  "ticker": "MMYT",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 76.97,
-  "adr_pct": 4.15,
-  "avg_volume": 758045.0,
+  "breakout_level": 53.64,
+  "adr_pct": 4.18,
+  "avg_volume": 765335.0,
   "criteria": [
-   "nahe_ausbruch:-1.5%",
+   "nahe_ausbruch:-2.7%",
    "trend_intakt",
-   "rel_staerke:+48pp"
+   "rel_staerke:+9pp"
   ],
-  "name": "Cracker Barrel Old Country Store, Inc."
+  "name": "MakeMyTrip Limited"
+ },
+ {
+  "ticker": "SIBN",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 26.19,
+  "adr_pct": 4.1,
+  "avg_volume": 756640.0,
+  "criteria": [
+   "nahe_ausbruch:-1.0%",
+   "trend_intakt",
+   "rel_staerke:+44pp"
+  ],
+  "name": "SI-BONE, Inc."
  },
  {
   "ticker": "ASND",
@@ -2132,44 +1917,44 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 282.24,
-  "adr_pct": 3.34,
-  "avg_volume": 752375.0,
+  "adr_pct": 3.21,
+  "avg_volume": 741850.0,
   "criteria": [
    "nahe_ausbruch:-0.6%",
    "trend_intakt",
-   "rel_staerke:+7pp"
+   "rel_staerke:+11pp"
   ],
   "name": "Ascendis Pharma A/S"
  },
  {
-  "ticker": "ARXS",
+  "ticker": "TARS",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 55.62,
-  "adr_pct": 5.39,
-  "avg_volume": 745315.0,
+  "breakout_level": 84.92,
+  "adr_pct": 4.97,
+  "avg_volume": 737865.0,
   "criteria": [
-   "nahe_ausbruch:0.8%",
+   "nahe_ausbruch:-0.6%",
    "trend_intakt",
-   "rel_staerke:+9pp"
+   "rel_staerke:+5pp"
   ],
-  "name": "Arxis, Inc."
+  "name": "Tarsus Pharmaceuticals, Inc."
  },
  {
-  "ticker": "PCTY",
+  "ticker": "IRON",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 185.925,
-  "adr_pct": 3.57,
-  "avg_volume": 737915.0,
+  "breakout_level": 91.41,
+  "adr_pct": 4.67,
+  "avg_volume": 736145.0,
   "criteria": [
-   "nahe_ausbruch:-1.2%",
+   "nahe_ausbruch:-3.6%",
    "trend_intakt",
-   "rel_staerke:+32pp"
+   "rel_staerke:+18pp"
   ],
-  "name": "Paylocity Holding Corporation"
+  "name": "Disc Medicine, Inc."
  },
  {
   "ticker": "ETON",
@@ -2177,14 +1962,29 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 70.64,
-  "adr_pct": 7.17,
-  "avg_volume": 726850.0,
+  "adr_pct": 7.08,
+  "avg_volume": 734955.0,
   "criteria": [
-   "nahe_ausbruch:-4.8%",
+   "nahe_ausbruch:-4.5%",
    "trend_intakt",
-   "rel_staerke:+17pp"
+   "rel_staerke:+18pp"
   ],
   "name": "Eton Pharmaceuticals, Inc."
+ },
+ {
+  "ticker": "PCTY",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 185.925,
+  "adr_pct": 3.61,
+  "avg_volume": 710910.0,
+  "criteria": [
+   "nahe_ausbruch:-1.5%",
+   "trend_intakt",
+   "rel_staerke:+32pp"
+  ],
+  "name": "Paylocity Holding Corporation"
  },
  {
   "ticker": "GCT",
@@ -2192,14 +1992,29 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 70.0,
-  "adr_pct": 6.58,
-  "avg_volume": 714415.0,
+  "adr_pct": 6.53,
+  "avg_volume": 705460.0,
   "criteria": [
-   "nahe_ausbruch:-0.5%",
+   "nahe_ausbruch:-0.1%",
    "trend_intakt",
-   "rel_staerke:+37pp"
+   "rel_staerke:+38pp"
   ],
   "name": "GigaCloud Technology Inc"
+ },
+ {
+  "ticker": "AURA",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 8.285,
+  "adr_pct": 6.67,
+  "avg_volume": 694965.0,
+  "criteria": [
+   "nahe_ausbruch:-1.3%",
+   "trend_intakt",
+   "rel_staerke:+17pp"
+  ],
+  "name": "Aura Biosciences, Inc."
  },
  {
   "ticker": "MAZE",
@@ -2207,29 +2022,14 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 38.0,
-  "adr_pct": 6.25,
-  "avg_volume": 693895.0,
+  "adr_pct": 6.19,
+  "avg_volume": 686495.0,
   "criteria": [
-   "nahe_ausbruch:-2.4%",
+   "nahe_ausbruch:-2.3%",
    "trend_intakt",
-   "rel_staerke:+44pp"
+   "rel_staerke:+54pp"
   ],
   "name": "Maze Therapeutics, Inc."
- },
- {
-  "ticker": "MIRM",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 111.82,
-  "adr_pct": 4.56,
-  "avg_volume": 679675.0,
-  "criteria": [
-   "nahe_ausbruch:-4.0%",
-   "trend_intakt",
-   "rel_staerke:+11pp"
-  ],
-  "name": "Mirum Pharmaceuticals, Inc."
  },
  {
   "ticker": "VCTR",
@@ -2237,28 +2037,223 @@
   "liste": "spekulativ",
   "score": 65,
   "breakout_level": 129.31,
-  "adr_pct": 4.24,
-  "avg_volume": 678655.0,
+  "adr_pct": 4.22,
+  "avg_volume": 670620.0,
   "criteria": [
-   "nahe_ausbruch:-2.2%",
+   "nahe_ausbruch:-0.9%",
    "trend_intakt",
-   "rel_staerke:+16pp"
+   "rel_staerke:+18pp"
   ],
   "name": "Victory Capital Holdings, Inc."
+ },
+ {
+  "ticker": "CBIO",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 27.03,
+  "adr_pct": 10.35,
+  "avg_volume": 639550.0,
+  "criteria": [
+   "volumen_aufbau:6.6x",
+   "trend_intakt",
+   "rel_staerke:+19pp"
+  ],
+  "name": "Crescent Biopharma, Inc."
+ },
+ {
+  "ticker": "LIVN",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 99.38,
+  "adr_pct": 3.07,
+  "avg_volume": 638935.0,
+  "criteria": [
+   "nahe_ausbruch:-2.3%",
+   "trend_intakt",
+   "rel_staerke:+26pp"
+  ],
+  "name": "LivaNova PLC"
  },
  {
   "ticker": "OSPN",
   "market": "us",
   "liste": "spekulativ",
   "score": 65,
-  "breakout_level": 25.3124,
-  "adr_pct": 4.6,
-  "avg_volume": 609235.0,
+  "breakout_level": 24.7358,
+  "adr_pct": 4.52,
+  "avg_volume": 599750.0,
   "criteria": [
-   "nahe_ausbruch:-4.7%",
+   "nahe_ausbruch:-0.3%",
    "trend_intakt",
-   "rel_staerke:+54pp"
+   "rel_staerke:+57pp"
   ],
   "name": "OneSpan Inc."
+ },
+ {
+  "ticker": "AMPH",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 31.0,
+  "adr_pct": 4.36,
+  "avg_volume": 571335.0,
+  "criteria": [
+   "nahe_ausbruch:-4.8%",
+   "trend_intakt",
+   "rel_staerke:+31pp"
+  ],
+  "name": "Amphastar Pharmaceuticals, Inc."
+ },
+ {
+  "ticker": "FWRD",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 24.04,
+  "adr_pct": 7.82,
+  "avg_volume": 568330.0,
+  "criteria": [
+   "nahe_ausbruch:-3.0%",
+   "trend_intakt",
+   "rel_staerke:+45pp"
+  ],
+  "name": "Forward Air Corporation"
+ },
+ {
+  "ticker": "ALGT",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 98.7,
+  "adr_pct": 5.33,
+  "avg_volume": 558085.0,
+  "criteria": [
+   "nahe_ausbruch:-2.3%",
+   "trend_intakt",
+   "rel_staerke:+29pp"
+  ],
+  "name": "Allegiant Travel Company"
+ },
+ {
+  "ticker": "KNSA",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 105.389,
+  "adr_pct": 3.96,
+  "avg_volume": 555625.0,
+  "criteria": [
+   "nahe_ausbruch:-0.3%",
+   "trend_intakt",
+   "rel_staerke:+37pp"
+  ],
+  "name": "Kiniksa Pharmaceuticals International, plc"
+ },
+ {
+  "ticker": "INTA",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 47.33,
+  "adr_pct": 4.26,
+  "avg_volume": 555120.0,
+  "criteria": [
+   "nahe_ausbruch:-3.2%",
+   "trend_intakt",
+   "rel_staerke:+22pp"
+  ],
+  "name": "Intapp, Inc."
+ },
+ {
+  "ticker": "POOL",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 221.5096,
+  "adr_pct": 3.1,
+  "avg_volume": 541660.0,
+  "criteria": [
+   "nahe_ausbruch:-1.0%",
+   "trend_intakt",
+   "rel_staerke:+27pp"
+  ],
+  "name": "Pool Corporation"
+ },
+ {
+  "ticker": "COKE",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 222.98,
+  "adr_pct": 4.32,
+  "avg_volume": 535190.0,
+  "criteria": [
+   "nahe_ausbruch:-0.8%",
+   "trend_intakt",
+   "rel_staerke:+20pp"
+  ],
+  "name": "Coca-Cola Consolidated, Inc."
+ },
+ {
+  "ticker": "CBLL",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 30.128,
+  "adr_pct": 4.25,
+  "avg_volume": 510800.0,
+  "criteria": [
+   "nahe_ausbruch:-2.2%",
+   "trend_intakt",
+   "rel_staerke:+24pp"
+  ],
+  "name": "CeriBell, Inc."
+ },
+ {
+  "ticker": "BATRK",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 55.1,
+  "adr_pct": 3.04,
+  "avg_volume": 498770.0,
+  "criteria": [
+   "nahe_ausbruch:-4.5%",
+   "trend_intakt",
+   "rel_staerke:+9pp"
+  ],
+  "name": "Atlanta Braves Holdings, Inc."
+ },
+ {
+  "ticker": "PATK",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 87.07,
+  "adr_pct": 3.26,
+  "avg_volume": 490600.0,
+  "criteria": [
+   "nahe_ausbruch:-2.3%",
+   "trend_intakt",
+   "rel_staerke:+14pp"
+  ],
+  "name": "Patrick Industries, Inc."
+ },
+ {
+  "ticker": "CMCO",
+  "market": "us",
+  "liste": "spekulativ",
+  "score": 65,
+  "breakout_level": 22.14,
+  "adr_pct": 6.67,
+  "avg_volume": 484425.0,
+  "criteria": [
+   "nahe_ausbruch:-4.0%",
+   "trend_intakt",
+   "rel_staerke:+24pp"
+  ],
+  "name": "Columbus McKinnon Corporation"
  }
 ]
