@@ -128,22 +128,6 @@
   "name": "American Public Education, Inc."
  },
  {
-  "ticker": "AIR.DE",
-  "market": "eu",
-  "liste": "konservativ",
-  "score": 90,
-  "breakout_level": 210.1,
-  "adr_pct": 2.17,
-  "avg_volume": 260164.7,
-  "criteria": [
-   "volumen_aufbau:1.5x",
-   "nahe_ausbruch:0.1%",
-   "trend_intakt",
-   "rel_staerke:+6pp"
-  ],
-  "name": "Airbus"
- },
- {
   "ticker": "PLUS",
   "market": "us",
   "liste": "spekulativ",
@@ -196,10 +180,10 @@
   "score": 70,
   "breakout_level": 57.6,
   "adr_pct": 4.3,
-  "avg_volume": 106566.85,
+  "avg_volume": 103091.45,
   "criteria": [
-   "volumen_aufbau:1.8x",
-   "nahe_ausbruch:-4.9%",
+   "volumen_aufbau:1.6x",
+   "nahe_ausbruch:-3.9%",
    "trend_intakt"
   ],
   "name": "SMA Solar"
@@ -445,21 +429,6 @@
   "name": "Erasca, Inc."
  },
  {
-  "ticker": "DTE.DE",
-  "market": "eu",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 29.01,
-  "adr_pct": 1.58,
-  "avg_volume": 6613038.75,
-  "criteria": [
-   "nahe_ausbruch:0.6%",
-   "trend_intakt",
-   "rel_staerke:+7pp"
-  ],
-  "name": "Deutsche Telekom"
- },
- {
   "ticker": "FTNT",
   "market": "us",
   "liste": "spekulativ",
@@ -473,6 +442,21 @@
    "rel_staerke:+16pp"
   ],
   "name": "Fortinet, Inc."
+ },
+ {
+  "ticker": "DTE.DE",
+  "market": "eu",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 29.39,
+  "adr_pct": 1.55,
+  "avg_volume": 6475800.5,
+  "criteria": [
+   "nahe_ausbruch:-0.3%",
+   "trend_intakt",
+   "rel_staerke:+7pp"
+  ],
+  "name": "Deutsche Telekom"
  },
  {
   "ticker": "WEN",
@@ -1000,21 +984,6 @@
   "name": "Criteo S.A."
  },
  {
-  "ticker": "BAYN.DE",
-  "market": "eu",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 58.58,
-  "adr_pct": 2.59,
-  "avg_volume": 2526500.75,
-  "criteria": [
-   "nahe_ausbruch:-4.7%",
-   "trend_intakt",
-   "rel_staerke:+12pp"
-  ],
-  "name": "Bayer"
- },
- {
   "ticker": "XERS",
   "market": "us",
   "liste": "spekulativ",
@@ -1043,6 +1012,21 @@
    "rel_staerke:+25pp"
   ],
   "name": "Supernus, Inc."
+ },
+ {
+  "ticker": "BAYN.DE",
+  "market": "eu",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 58.58,
+  "adr_pct": 2.49,
+  "avg_volume": 2437172.35,
+  "criteria": [
+   "nahe_ausbruch:-5.0%",
+   "trend_intakt",
+   "rel_staerke:+17pp"
+  ],
+  "name": "Bayer"
  },
  {
   "ticker": "RYTM",
@@ -1360,6 +1344,21 @@
   "name": "Extreme Networks, Inc."
  },
  {
+  "ticker": "BMW.DE",
+  "market": "eu",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 62.7,
+  "adr_pct": 2.3,
+  "avg_volume": 1658734.45,
+  "criteria": [
+   "nahe_ausbruch:-1.0%",
+   "trend_intakt",
+   "rel_staerke:+7pp"
+  ],
+  "name": "BMW"
+ },
+ {
   "ticker": "BIIB",
   "market": "us",
   "liste": "spekulativ",
@@ -1525,21 +1524,6 @@
   "name": "Beta Bionics, Inc."
  },
  {
-  "ticker": "DTG.DE",
-  "market": "eu",
-  "liste": "konservativ",
-  "score": 65,
-  "breakout_level": 47.6,
-  "adr_pct": 2.4,
-  "avg_volume": 1258229.8,
-  "criteria": [
-   "nahe_ausbruch:0.9%",
-   "trend_intakt",
-   "rel_staerke:+10pp"
-  ],
-  "name": "Daimler Truck"
- },
- {
   "ticker": "FOX",
   "market": "us",
   "liste": "konservativ",
@@ -1553,6 +1537,21 @@
    "rel_staerke:+20pp"
   ],
   "name": "Fox Corporation"
+ },
+ {
+  "ticker": "DTG.DE",
+  "market": "eu",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 48.53,
+  "adr_pct": 2.37,
+  "avg_volume": 1235458.15,
+  "criteria": [
+   "nahe_ausbruch:-1.3%",
+   "trend_intakt",
+   "rel_staerke:+10pp"
+  ],
+  "name": "Daimler Truck"
  },
  {
   "ticker": "PGNY",
@@ -1645,6 +1644,21 @@
   "name": "CAE Inc"
  },
  {
+  "ticker": "SHL.DE",
+  "market": "eu",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 46.25,
+  "adr_pct": 1.53,
+  "avg_volume": 852730.1,
+  "criteria": [
+   "nahe_ausbruch:-0.1%",
+   "trend_intakt",
+   "rel_staerke:+17pp"
+  ],
+  "name": "Siemens Healthineers"
+ },
+ {
   "ticker": "TRMD",
   "market": "us",
   "liste": "konservativ",
@@ -1735,34 +1749,49 @@
   "name": "Willis Towers Watson Public Limited Company"
  },
  {
+  "ticker": "CON.DE",
+  "market": "eu",
+  "liste": "konservativ",
+  "score": 65,
+  "breakout_level": 78.78,
+  "adr_pct": 1.67,
+  "avg_volume": 460122.35,
+  "criteria": [
+   "nahe_ausbruch:-0.2%",
+   "trend_intakt",
+   "rel_staerke:+11pp"
+  ],
+  "name": "Continental"
+ },
+ {
   "ticker": "MRK.DE",
   "market": "eu",
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 159.8,
-  "adr_pct": 1.7,
-  "avg_volume": 302687.35,
+  "adr_pct": 1.69,
+  "avg_volume": 295407.05,
   "criteria": [
-   "nahe_ausbruch:-3.5%",
+   "nahe_ausbruch:-2.8%",
    "trend_intakt",
-   "rel_staerke:+7pp"
+   "rel_staerke:+10pp"
   ],
   "name": "Merck KGaA"
  },
  {
-  "ticker": "MUV2.DE",
+  "ticker": "AIR.DE",
   "market": "eu",
   "liste": "konservativ",
   "score": 65,
-  "breakout_level": 591.8,
-  "adr_pct": 1.53,
-  "avg_volume": 253592.5,
+  "breakout_level": 211.3,
+  "adr_pct": 2.14,
+  "avg_volume": 253984.95,
   "criteria": [
-   "nahe_ausbruch:0.7%",
+   "nahe_ausbruch:-0.5%",
    "trend_intakt",
-   "rel_staerke:+14pp"
+   "rel_staerke:+7pp"
   ],
-  "name": "Münchener Rück"
+  "name": "Airbus"
  },
  {
   "ticker": "SRT3.DE",
@@ -1770,12 +1799,12 @@
   "liste": "konservativ",
   "score": 65,
   "breakout_level": 308.7,
-  "adr_pct": 2.06,
-  "avg_volume": 63350.85,
+  "adr_pct": 2.03,
+  "avg_volume": 61208.45,
   "criteria": [
    "nahe_ausbruch:-1.7%",
    "trend_intakt",
-   "rel_staerke:+13pp"
+   "rel_staerke:+15pp"
   ],
   "name": "Sartorius"
  },
@@ -2228,35 +2257,5 @@
    "rel_staerke:+30pp"
   ],
   "name": "ICON plc"
- },
- {
-  "ticker": "AZTA",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 51.98,
-  "adr_pct": 4.15,
-  "avg_volume": 741130.0,
-  "criteria": [
-   "nahe_ausbruch:-2.3%",
-   "trend_intakt",
-   "rel_staerke:+48pp"
-  ],
-  "name": "Azenta, Inc."
- },
- {
-  "ticker": "RCEL",
-  "market": "us",
-  "liste": "spekulativ",
-  "score": 65,
-  "breakout_level": 19.66,
-  "adr_pct": 6.48,
-  "avg_volume": 711980.0,
-  "criteria": [
-   "nahe_ausbruch:-0.5%",
-   "trend_intakt",
-   "rel_staerke:+70pp"
-  ],
-  "name": "Avita Medical, Inc."
  }
 ]
